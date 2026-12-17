@@ -29,6 +29,11 @@ a{color:#E30613}a:hover{color:#B0040F}
 .tab:hover{color:#E30613;background:#EDEAE8}
 .tab.on{background:#FFFFFF;color:#E30613;border-top-color:#E30613}
 @media (max-width:560px){.tab{flex:1 1 0;padding:12px 8px;font-size:13px;letter-spacing:.04em}}
+.lang{margin-left:auto;align-self:center;display:flex;gap:2px;background:#FFFFFF;border-radius:99px;padding:3px;box-shadow:0 2px 8px rgba(31,43,71,.08)}
+.lg{font-size:13px;font-weight:600;letter-spacing:.06em;text-decoration:none;color:#1F2B47;padding:6px 12px;border-radius:99px}
+.lg:hover{color:#E30613}
+.lg.on{background:#E30613;color:#FFFFFF}
+@media (max-width:560px){.tab svg{display:none}.lg{padding:6px 9px}}
 </style>
 </head>
 <body>
@@ -38,7 +43,8 @@ a{color:#E30613}a:hover{color:#B0040F}
 <nav aria-label="Elige tu perfil" style="background: #F2F1F0;">
   <div class="wrap tabs">
     <a href="/" class="tab on" aria-current="page"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7.5L21 11"></path><path d="M5 9.5V20h14V9.5"></path><path d="M10 20v-5h4v5"></path></svg>Propietarios</a>
-    <a href="/reservas/" class="tab"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M10.8 12.2L20 3"></path><path d="M17 6l3 3"></path><path d="M15 8l2 2"></path></svg>Huéspedes<span class="hide-m">&nbsp;· Reservar</span></a>
+    <a href="/reservas/" class="tab"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M10.8 12.2L20 3"></path><path d="M17 6l3 3"></path><path d="M15 8l2 2"></path></svg><span>Huéspedes<span class="hide-m"> · Reservar</span></span></a>
+    <div class="lang" role="group" aria-label="Idioma"><a href="/" class="lg on" aria-current="true" lang="es" hreflang="es" title="Español">ES</a><a href="/en/" class="lg" lang="en" hreflang="en" title="English">EN</a></div>
   </div>
 </nav>
 
